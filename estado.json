@@ -1,35 +1,29 @@
 {
-  "actualizado": "2026-11-30T18:48-05:00",
+  "actualizado": "2026-12-01T07:19-05:00",
   "color": "verde",
   "p3_mm": 0.0,
   "lluvia_por_dia_mm": {
-    "2026-11-27": 0.0,
     "2026-11-28": 0.0,
     "2026-11-29": 0.0,
-    "2026-11-30": 0.0
+    "2026-11-30": 0.0,
+    "2026-12-01": 0.0
   },
   "pronostico": [
     {
-      "fecha": "2026-12-01",
-      "mm": 1.9
-    },
-    {
       "fecha": "2026-12-02",
-      "mm": 1.1
+      "mm": 0.4
     },
     {
       "fecha": "2026-12-03",
-      "mm": 1.5
-    }
-  ],
-  "avisos": [
+      "mm": 0.6
+    },
     {
-      "color": "verde",
-      "titulo": "Se espera más lluvia",
-      "texto": "El pronóstico anuncia unos 4 mm en los próximos 3 días. Es un pronóstico: puede fallar, pero conviene alistarse."
+      "fecha": "2026-12-04",
+      "mm": 1.1
     }
   ],
-  "fuente": "GPM IMERG Early V07 (133 archivos de 30 min) y Open-Meteo. Umbrales preliminares 10.0 y 17.0 mm en 3 días.",
+  "avisos": [],
+  "fuente": "GPM IMERG Early V07 (130 archivos de 30 min) y Open-Meteo. Umbrales preliminares 10.0 y 17.0 mm en 3 días.",
   "nota": "El rojo lo declara el COE de Lurigancho-Chosica. Este archivo solo propone hasta naranja.",
   "umbrales_mm": {
     "amarillo": 10.0,
@@ -37,15 +31,15 @@
   },
   "lluvia_24h_mm": 0.0,
   "intensidad_max_mm_h": 0.0,
-  "hora_intensidad_max": "2026-11-27T18:30-05:00",
-  "dato_satelite_hasta": "2026-11-30T12:30-05:00",
+  "hora_intensidad_max": "2026-11-28T07:00-05:00",
+  "dato_satelite_hasta": "2026-12-01T01:30-05:00",
   "tiempo_ahora": {
-    "hora": "2026-11-30T18:45-05:00",
-    "temp_c": 19.2,
-    "humedad": 98,
+    "hora": "2026-12-01T07:15-05:00",
+    "temp_c": 18.6,
+    "humedad": 97,
     "nubes": 100,
-    "viento_kmh": 4.1,
-    "prob_lluvia_hoy": 96,
+    "viento_kmh": 3.2,
+    "prob_lluvia_hoy": 89,
     "fuente": "Open-Meteo (modelo)"
   },
   "color_desde": "2026-11-10T08:19-05:00"
