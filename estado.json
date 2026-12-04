@@ -1,31 +1,32 @@
 {
-  "actualizado": "2026-12-04T03:26-05:00",
+  "actualizado": "2026-12-04T12:16-05:00",
   "color": "verde",
-  "p3_mm": 0.1,
+  "p3_mm": 0.0,
   "lluvia_por_dia_mm": {
     "2026-12-01": 0.0,
     "2026-12-02": 0.0,
-    "2026-12-03": 0.0
+    "2026-12-03": 0.0,
+    "2026-12-04": 0.0
   },
   "pronostico": [
     {
       "fecha": "2026-12-05",
-      "mm": 4.4
+      "mm": 6.5
     },
     {
       "fecha": "2026-12-06",
-      "mm": 1.2
+      "mm": 3.1
     },
     {
       "fecha": "2026-12-07",
-      "mm": 3.0
+      "mm": 2.6
     }
   ],
   "avisos": [
     {
       "color": "verde",
       "titulo": "Se espera más lluvia",
-      "texto": "El pronóstico anuncia unos 9 mm en los próximos 3 días. Es un pronóstico: puede fallar, pero conviene alistarse."
+      "texto": "El pronóstico anuncia unos 12 mm en los próximos 3 días. Es un pronóstico: puede fallar, pero conviene alistarse."
     }
   ],
   "fuente": "GPM IMERG Early V07 (134 archivos de 30 min) y Open-Meteo. Umbrales preliminares 10.0 y 17.0 mm en 3 días.",
@@ -37,14 +38,14 @@
   "lluvia_24h_mm": 0.0,
   "intensidad_max_mm_h": 0.1,
   "hora_intensidad_max": "2026-12-02T00:00-05:00",
-  "dato_satelite_hasta": "2026-12-03T21:30-05:00",
+  "dato_satelite_hasta": "2026-12-04T06:30-05:00",
   "tiempo_ahora": {
-    "hora": "2026-12-04T03:15-05:00",
-    "temp_c": 18.8,
-    "humedad": 99,
+    "hora": "2026-12-04T12:15-05:00",
+    "temp_c": 21.6,
+    "humedad": 83,
     "nubes": 100,
-    "viento_kmh": 0.2,
-    "prob_lluvia_hoy": 56,
+    "viento_kmh": 12.3,
+    "prob_lluvia_hoy": 93,
     "fuente": "Open-Meteo (modelo)"
   },
   "color_desde": "2026-11-10T08:19-05:00"
