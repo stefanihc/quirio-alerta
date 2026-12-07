@@ -1,29 +1,29 @@
 {
-  "actualizado": "2026-12-06T21:48-05:00",
+  "actualizado": "2026-12-07T07:14-05:00",
   "color": "verde",
   "p3_mm": 0.1,
   "lluvia_por_dia_mm": {
-    "2026-12-03": 0.0,
     "2026-12-04": 0.1,
     "2026-12-05": 0.0,
-    "2026-12-06": 0.0
+    "2026-12-06": 0.0,
+    "2026-12-07": 0.0
   },
   "pronostico": [
     {
-      "fecha": "2026-12-07",
-      "mm": 1.0
-    },
-    {
       "fecha": "2026-12-08",
-      "mm": 0.4
+      "mm": 0.3
     },
     {
       "fecha": "2026-12-09",
-      "mm": 0.2
+      "mm": 0.1
+    },
+    {
+      "fecha": "2026-12-10",
+      "mm": 0.9
     }
   ],
   "avisos": [],
-  "fuente": "GPM IMERG Early V07 (133 archivos de 30 min) y Open-Meteo. Umbrales preliminares 10.0 y 17.0 mm en 3 días.",
+  "fuente": "GPM IMERG Early V07 (134 archivos de 30 min) y Open-Meteo. Umbrales preliminares 10.0 y 17.0 mm en 3 días.",
   "nota": "El rojo lo declara el COE de Lurigancho-Chosica. Este archivo solo propone hasta naranja.",
   "umbrales_mm": {
     "amarillo": 10.0,
@@ -32,14 +32,14 @@
   "lluvia_24h_mm": 0.0,
   "intensidad_max_mm_h": 0.1,
   "hora_intensidad_max": "2026-12-04T16:00-05:00",
-  "dato_satelite_hasta": "2026-12-06T15:30-05:00",
+  "dato_satelite_hasta": "2026-12-07T01:30-05:00",
   "tiempo_ahora": {
-    "hora": "2026-12-06T21:45-05:00",
-    "temp_c": 18.3,
-    "humedad": 100,
+    "hora": "2026-12-07T07:00-05:00",
+    "temp_c": 18.1,
+    "humedad": 99,
     "nubes": 100,
-    "viento_kmh": 1.9,
-    "prob_lluvia_hoy": 86,
+    "viento_kmh": 2.9,
+    "prob_lluvia_hoy": 26,
     "fuente": "Open-Meteo (modelo)"
   },
   "color_desde": "2026-11-10T08:19-05:00"
