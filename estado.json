@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-07T07:14-05:00",
+  "actualizado": "2026-12-07T21:27-05:00",
   "color": "verde",
-  "p3_mm": 0.1,
+  "p3_mm": 0.0,
   "lluvia_por_dia_mm": {
-    "2026-12-04": 0.1,
+    "2026-12-04": 0.0,
     "2026-12-05": 0.0,
     "2026-12-06": 0.0,
     "2026-12-07": 0.0
@@ -11,11 +11,11 @@
   "pronostico": [
     {
       "fecha": "2026-12-08",
-      "mm": 0.3
+      "mm": 0.5
     },
     {
       "fecha": "2026-12-09",
-      "mm": 0.1
+      "mm": 0
     },
     {
       "fecha": "2026-12-10",
@@ -30,16 +30,16 @@
     "naranja": 17.0
   },
   "lluvia_24h_mm": 0.0,
-  "intensidad_max_mm_h": 0.1,
-  "hora_intensidad_max": "2026-12-04T16:00-05:00",
-  "dato_satelite_hasta": "2026-12-07T01:30-05:00",
+  "intensidad_max_mm_h": 0.0,
+  "hora_intensidad_max": "2026-12-04T21:00-05:00",
+  "dato_satelite_hasta": "2026-12-07T15:30-05:00",
   "tiempo_ahora": {
-    "hora": "2026-12-07T07:00-05:00",
-    "temp_c": 18.1,
-    "humedad": 99,
+    "hora": "2026-12-07T21:15-05:00",
+    "temp_c": 18.2,
+    "humedad": 100,
     "nubes": 100,
-    "viento_kmh": 2.9,
-    "prob_lluvia_hoy": 26,
+    "viento_kmh": 2.1,
+    "prob_lluvia_hoy": 63,
     "fuente": "Open-Meteo (modelo)"
   },
   "color_desde": "2026-11-10T08:19-05:00"
