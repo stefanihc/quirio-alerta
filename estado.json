@@ -48,5 +48,7 @@
     "prob_lluvia_hoy": 82,
     "fuente": "Open-Meteo (modelo)"
   },
-  "color_desde": "2026-11-10T08:19-05:00"
+  "color_desde": "2026-11-10T08:19-05:00",
+  "atrasado": true,
+  "ultimo_intento": "2026-12-22T03:47-05:00"
 }
