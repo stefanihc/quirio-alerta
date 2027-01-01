@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T07:43-05:00",
+  "actualizado": "2027-01-01T15:35-05:00",
   "color": "verde",
   "p3_mm": 0.0,
   "lluvia_por_dia_mm": {
@@ -11,25 +11,25 @@
   "pronostico": [
     {
       "fecha": "2027-01-02",
-      "mm": 3.4
+      "mm": 3.6
     },
     {
       "fecha": "2027-01-03",
-      "mm": 3.5
+      "mm": 2.0
     },
     {
       "fecha": "2027-01-04",
-      "mm": 13.0
+      "mm": 8.1
     }
   ],
   "avisos": [
     {
       "color": "verde",
       "titulo": "Se espera más lluvia",
-      "texto": "El pronóstico anuncia unos 20 mm en los próximos 3 días. Es un pronóstico: puede fallar, pero conviene alistarse."
+      "texto": "El pronóstico anuncia unos 14 mm en los próximos 3 días. Es un pronóstico: puede fallar, pero conviene alistarse."
     }
   ],
-  "fuente": "GPM IMERG Early V07 (132 archivos de 30 min) y Open-Meteo. Umbrales preliminares 10.0 y 17.0 mm en 3 días.",
+  "fuente": "GPM IMERG Early V07 (133 archivos de 30 min) y Open-Meteo. Umbrales preliminares 10.0 y 17.0 mm en 3 días.",
   "nota": "El rojo lo declara el COE de Lurigancho-Chosica. Este archivo solo propone hasta naranja.",
   "umbrales_mm": {
     "amarillo": 10.0,
@@ -37,15 +37,15 @@
   },
   "lluvia_24h_mm": 0.0,
   "intensidad_max_mm_h": 0.0,
-  "hora_intensidad_max": "2026-12-29T07:30-05:00",
-  "dato_satelite_hasta": "2027-01-01T01:30-05:00",
+  "hora_intensidad_max": "2026-12-29T15:30-05:00",
+  "dato_satelite_hasta": "2027-01-01T09:30-05:00",
   "tiempo_ahora": {
-    "hora": "2027-01-01T07:30-05:00",
-    "temp_c": 20.3,
+    "hora": "2027-01-01T15:30-05:00",
+    "temp_c": 20.2,
     "humedad": 94,
-    "nubes": 93,
-    "viento_kmh": 3.2,
-    "prob_lluvia_hoy": 80,
+    "nubes": 100,
+    "viento_kmh": 7.1,
+    "prob_lluvia_hoy": 91,
     "fuente": "Open-Meteo (modelo)"
   },
   "color_desde": "2026-11-10T08:19-05:00"
