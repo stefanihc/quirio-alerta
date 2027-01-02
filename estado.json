@@ -1,18 +1,13 @@
 {
-  "actualizado": "2027-01-01T20:42-05:00",
+  "actualizado": "2027-01-02T03:35-05:00",
   "color": "verde",
   "p3_mm": 0.0,
   "lluvia_por_dia_mm": {
-    "2026-12-29": 0.0,
     "2026-12-30": 0.0,
     "2026-12-31": 0.0,
     "2027-01-01": 0.0
   },
   "pronostico": [
-    {
-      "fecha": "2027-01-02",
-      "mm": 3.6
-    },
     {
       "fecha": "2027-01-03",
       "mm": 1.8
@@ -20,13 +15,17 @@
     {
       "fecha": "2027-01-04",
       "mm": 6.8
+    },
+    {
+      "fecha": "2027-01-05",
+      "mm": 10.8
     }
   ],
   "avisos": [
     {
       "color": "verde",
       "titulo": "Se espera más lluvia",
-      "texto": "El pronóstico anuncia unos 12 mm en los próximos 3 días. Es un pronóstico: puede fallar, pero conviene alistarse."
+      "texto": "El pronóstico anuncia unos 19 mm en los próximos 3 días. Es un pronóstico: puede fallar, pero conviene alistarse."
     }
   ],
   "fuente": "GPM IMERG Early V07 (133 archivos de 30 min) y Open-Meteo. Umbrales preliminares 10.0 y 17.0 mm en 3 días.",
@@ -37,15 +36,15 @@
   },
   "lluvia_24h_mm": 0.0,
   "intensidad_max_mm_h": 0.0,
-  "hora_intensidad_max": "2026-12-29T20:30-05:00",
-  "dato_satelite_hasta": "2027-01-01T14:30-05:00",
+  "hora_intensidad_max": "2026-12-30T03:30-05:00",
+  "dato_satelite_hasta": "2027-01-01T21:30-05:00",
   "tiempo_ahora": {
-    "hora": "2027-01-01T20:30-05:00",
-    "temp_c": 18.8,
-    "humedad": 100,
+    "hora": "2027-01-02T03:30-05:00",
+    "temp_c": 19.0,
+    "humedad": 99,
     "nubes": 100,
-    "viento_kmh": 0.8,
-    "prob_lluvia_hoy": 95,
+    "viento_kmh": 2.7,
+    "prob_lluvia_hoy": 93,
     "fuente": "Open-Meteo (modelo)"
   },
   "color_desde": "2026-11-10T08:19-05:00"
